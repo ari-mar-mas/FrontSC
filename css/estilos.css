@@ -3,7 +3,7 @@ h1{ color: #482923;
     padding: 10px;
     font-family: 'Oranienbaum', serif;
     text-decoration: underline;
-    border-radius: 25%
+    border-radius: 20px 6px 20px 6px;
     width: 300px;
     height: 50px;
     display: flex;
@@ -11,56 +11,91 @@ h1{ color: #482923;
     justify-content: center;
   }
 
-.marron { color: #423122;
-          background-color: #B58660;
+.marron { color: #C2A77D;
+          background-color: #392B29;
           padding: 10px;
           text-decoration: underline;
           text-align: center;
           font-family: 'Noto Serif', serif;
           font-weight: 700;
+          border-radius: 100px 100px 100px 100px;
         }
 
-.marronI { color: #423122;
-        background-color: #B58660;
+.marronI { color: #C2A77D;
+        background-color: #392B29;
         padding: 10px;
         text-decoration: underline;
         font-family: 'Noto Serif', serif;
         font-weight: 700;
+        border-radius: 100px 100px 100px 100px;
         }
 
-.verde  {  color: #304011;
-           background-color: #92B056;
+.rojolol  {  color: #C2A77D;
+           background-color: #824B3E;
            padding: 10px;
+           border-radius: 100px 100px 100px 100px;
 
         }
 
-.globosdetexto {  color: #22291A;
-                          background-color: #C4D6A5;
+.globosdetexto {  color: #392B29;
+                          background-color: #C2A77D;
                           padding: 10px;
                           text-align: center;
+                          border-radius: 100px 100px 100px 100px;
+
                }
 
-.globosdetextoI {  color: #22291A;
-                  background-color: #C4D6A5;
+.globosdetextoI {  color: #392B29;
+                  background-color: #A9A08C;
                   padding: 10px;
+                  border-radius: 100px 100px 100px 100px;
+
                 }
 
 .globosdetextoII { color: #361C1C;
-                  background-color: #C76F6F;
+                  background-color: #C2A77D;
                   padding: 10px;
+                  border-radius: 100px 100px 100px 100px;
+
                  }
+ .globosdetextoIII { color: #361C1C;
+                   background-color: #A9A08C;
+                   padding: 10px;
+                   border-radius: 100px 100px 100px 100px;
+                  }
+
+
 
 .fondo  { background-color: #F4E9D8}
 
 .imagencentrada { text-align: center;
 
-.imagencentrada1 { text-align: center;
-  width: 600px;
-  height: auto;}
-
 }
 
-.imagencentrada2 { text-align: center;
+.imagencentrada2,
+.imagencentrada3 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  margin: 16px 0;
+ }
+
+  .imagencentrada2 img,
+.imagencentrada3 img {
+  text-align: center;
+  width: 1670px;    /* tamaño moderado en PC; probá entre 300px y 420px */
+  max-width: 85%;     /* deja margen a los costados en pantallas chicas */
+  height: auto;       /* mantiene la proporción sin recortar */
+  border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+  .imagencentrada2 img,
+  .imagencentrada3 img {
+    width: 240px;     /* más compactas en celular */
+  }
+}
 }
 
 .imagencentrada3 { text-align: center;
@@ -78,4 +113,4 @@ header { display: flex;
         height: 200px;
       border-radius: 50%}
 
-footer { display: flex; justify-content: space-around; align-items: center;}
+footer { display: flex; justify-content: space-around; align-items: center}
