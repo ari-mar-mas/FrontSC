@@ -1,8 +1,14 @@
-h1{ color: #8F2E2E;
+h1{ color: #482923;
     background-color:#C46C6C;
     padding: 10px;
+    font-family: 'Oranienbaum', serif;
     text-decoration: underline;
-    text-align: center;
+    border-radius: 25%
+    width: 300px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
   }
 
 .marron { color: #423122;
@@ -10,17 +16,22 @@ h1{ color: #8F2E2E;
           padding: 10px;
           text-decoration: underline;
           text-align: center;
+          font-family: 'Noto Serif', serif;
+          font-weight: 700;
         }
 
 .marronI { color: #423122;
         background-color: #B58660;
         padding: 10px;
         text-decoration: underline;
+        font-family: 'Noto Serif', serif;
+        font-weight: 700;
         }
 
 .verde  {  color: #304011;
            background-color: #92B056;
            padding: 10px;
+
         }
 
 .globosdetexto {  color: #22291A;
@@ -39,7 +50,32 @@ h1{ color: #8F2E2E;
                   padding: 10px;
                  }
 
-                 .fondo  { background-color: #FFE3E3}
+.fondo  { background-color: #F4E9D8}
 
 .imagencentrada { text-align: center;
+
+.imagencentrada1 { text-align: center;
+  width: 600px;
+  height: auto;}
+
 }
+
+.imagencentrada2 { text-align: center;
+}
+
+.imagencentrada3 { text-align: center;
+}
+
+header { display: flex;
+        justify-content: space-around; align-items: center;
+}
+.redes { width: 80px;
+        height: 80px;
+        border-radius: 25%  }
+
+
+.logo { width: 200px;
+        height: 200px;
+      border-radius: 50%}
+
+footer { display: flex; justify-content: space-around; align-items: center;}
