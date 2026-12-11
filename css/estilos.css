@@ -46,8 +46,9 @@
   max-width: 560px;
   height: auto;
   border-radius: 20px;
-  border: 3px solid #392B29;
+  border: 3px solid #C2A77D;
   object-fit: cover;
+  box-shadow: 0px 0px 15px 15px #824B3E;
 }
 
 /* Fila doble para Ingredientes + Videos */
@@ -134,6 +135,23 @@
   background-color: #C2A77D;
   color: #392B29;
   transform: translateY(-2px);
+}
+
+.guarda-decorativa {
+  margin-top: 18px;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.guarda-decorativa img {
+  width: 100%;
+  height: auto;
+  max-height: 110px;
+  object-fit: cover;
+  border-radius: 18px;
+  border: 2px solid #824B3E;
 }
 
 .marron {
@@ -238,6 +256,8 @@ header {
   border-radius: 25%;
   border: 2px solid #C2A77D;
 }
+
+.redes:hover {filter: opacity(.3);}
 
 .logo {
   width: 200px;
